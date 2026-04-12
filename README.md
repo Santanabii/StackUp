@@ -53,3 +53,6 @@ npm run dev
 
 5. Deployment
 Project is ready for deployment using Vercel
+
+**LIVE URL**
+https://stack-up-five.vercel.app/
