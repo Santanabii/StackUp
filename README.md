@@ -35,10 +35,9 @@ StackUp uses a sophisticated, grounded color palette designed for a premium read
 **Sage/Forest** (`#2F3E46`): Secondary text and descriptive labels.
 
 Installation & Setup
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/your-username/stackup.git](https://github.com/your-username/stackup.git)
-
+1. Clone the repository:
+   git clone 
+   
 2. Navigate to the project folder:
 Bash
 cd stackup
