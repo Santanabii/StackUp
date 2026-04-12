@@ -15,3 +15,15 @@ The React Compiler is not enabled on this template because of its impact on dev 
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
 # StackUp
+**StackUp** is a personal digital library and reading tracker built with React. It allows users to log their books, track their reading progress in real-time, and visualize their monthly reading statistics with a clean, modern UI.
+
+Features
+
+ **Personalized Dashboard**: View your entire collection at a glance with high-quality book covers and progress badges.
+ **Smart Filtering & Search**: Find books instantly by title or author, and filter your shelf by status (*Read*, *Reading*, or *To Read*).
+ **Progress Tracking**: A dynamic "Monthly Progress" card that automatically calculates how many books you've finished in the last 30 days.
+ **Quick Status Updates**: Change a book's status via a dropdown menu. Setting a book to "Read" triggers a custom rating interface.
+ **Local Persistence**: Uses browser `localStorage` to ensure your data stays safe without needing a complex backend.
+ **Responsive Design**: Fully optimized for mobile, tablet, and desktop viewing.
+
+ 
