@@ -26,4 +26,30 @@ Features
  **Local Persistence**: Uses browser `localStorage` to ensure your data stays safe without needing a complex backend.
  **Responsive Design**: Fully optimized for mobile, tablet, and desktop viewing.
 
- 
+ Design System
+
+StackUp uses a sophisticated, grounded color palette designed for a premium reading experience:
+**Espresso** (`#0F4C5C`): Primary headers and deep accents.
+ **Cream** (`#F4F1DE`): Warm background to reduce eye strain.
+**Burnt Orange** (`#E36414`): Call-to-action buttons and "Currently Reading" highlights.
+**Sage/Forest** (`#2F3E46`): Secondary text and descriptive labels.
+
+Installation & Setup
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/your-username/stackup.git](https://github.com/your-username/stackup.git)
+
+2. Navigate to the project folder:
+Bash
+cd stackup
+
+3. Install dependencies:
+Bash
+npm install
+
+4. Start the development server:
+Bash
+npm run dev
+
+5. Deployment
+Project is ready for deployment using Vercel
