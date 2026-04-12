@@ -5,9 +5,15 @@ import Auth from './components/Auth'
 import Navbar from './components/Navbar'
 
 function App() {
+  // Views: 'landing', 'auth', 'dashboard'
   const [view, setView] = useState('landing');
+  
+  // Auth Mode: 'login' or 'signup'
+  const [authMode, setAuthMode] = useState('login');
+  
   const [currentUser, setCurrentUser] = useState(null);
 
+  // Persistence: Check for an existing session on load
   useEffect(() => {
     const sessionUser = localStorage.getItem('stackup_session');
     if (sessionUser) {
@@ -15,6 +21,12 @@ function App() {
       setView('dashboard');
     }
   }, []);
+
+  // Helper function to open Auth in a specific mode
+  const openAuth = (mode) => {
+    setAuthMode(mode);
+    setView('auth');
+  };
 
   const handleAuthSuccess = (user) => {
     setCurrentUser(user);
@@ -33,13 +45,28 @@ function App() {
       <Navbar 
         view={view} 
         setView={setView} 
+        openAuth={openAuth}
         user={currentUser} 
         onLogout={handleLogout} 
       />
+
       <main>
-        {view === 'landing' && <LandingPage onGetStarted={() => setView('auth')} />}
-        {view === 'auth' && <Auth onAuthSuccess={handleAuthSuccess} />}
-        {view === 'dashboard' && <Dashboard user={currentUser} />}
+        {/* Landing Page: Get Started button here triggers 'signup' mode */}
+        {view === 'landing' && (
+          <LandingPage onGetStarted={() => openAuth('signup')} />
+        )}
+
+        {/* Auth Page: Receives the specific mode (login/signup) */}
+        {view === 'auth' && (
+          <Auth 
+            mode={authMode} 
+            onAuthSuccess={handleAuthSuccess} 
+          />
+        )}
+
+        {view === 'dashboard' && (
+          <Dashboard user={currentUser} />
+        )}
       </main>
     </div>
   );
